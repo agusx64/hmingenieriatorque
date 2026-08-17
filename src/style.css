@@ -1,0 +1,170 @@
+:root {
+  /* Dynamic Material You Dark Palette derived from Logo */
+  --md-sys-color-background: #121314;
+  --md-sys-color-surface: #1E1F22;
+  --md-sys-color-surface-variant: #2A2C30;
+  --md-sys-color-primary: #D3131B;
+  --md-sys-color-on-primary: #FFFFFF;
+  --md-sys-color-secondary: #8A8D8F;
+  --md-sys-color-on-background: #E2E2E6;
+  --md-sys-color-on-surface: #C6C6CA;
+  --md-sys-color-outline: #44474A;
+
+  /* Material 3 Shape Tokens */
+  --md-shape-corner-xlarge: 28px;
+  --md-shape-corner-full: 9999px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--md-sys-color-background);
+  color: var(--md-sys-color-on-background);
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px 16px;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+/* Header Section */
+.profile {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-wrapper {
+  background: transparent;
+  padding: 16px 24px;
+  border-radius: var(--md-shape-corner-xlarge);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  max-width: 280px;
+}
+
+.brand-logo {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.brand-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--md-sys-color-on-background);
+  margin-top: 8px;
+}
+
+.brand-tagline {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--md-sys-color-primary);
+}
+
+.badge {
+  background-color: var(--md-sys-color-surface-variant);
+  color: var(--md-sys-color-secondary);
+  font-size: 0.75rem;
+  padding: 6px 16px;
+  border-radius: var(--md-shape-corner-full);
+  font-weight: 500;
+  border: 1px solid var(--md-sys-color-outline);
+}
+
+/* Links Section */
+.links-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.m3-card {
+  background-color: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-background);
+  text-decoration: none;
+  padding: 18px 20px;
+  border-radius: var(--md-shape-corner-xlarge);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
+  border: 1px solid transparent;
+}
+
+.m3-card:hover {
+  background-color: var(--md-sys-color-surface-variant);
+  border-color: var(--md-sys-color-outline);
+  transform: translateY(-2px);
+}
+
+.m3-card .icon {
+  font-size: 24px;
+  color: var(--md-sys-color-secondary);
+}
+
+.card-text {
+  flex: 1;
+}
+
+.card-text h2 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--md-sys-color-on-background);
+}
+
+.card-text p {
+  font-size: 0.8rem;
+  color: var(--md-sys-color-secondary);
+}
+
+.m3-card .arrow {
+  font-size: 18px;
+  color: var(--md-sys-color-secondary);
+}
+
+/* Primary Action Card */
+.m3-card.primary-action {
+  background-color: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+}
+
+.m3-card.primary-action .icon,
+.m3-card.primary-action .card-text h2,
+.m3-card.primary-action .card-text p,
+.m3-card.primary-action .arrow {
+  color: var(--md-sys-color-on-primary);
+}
+
+.m3-card.primary-action:hover {
+  opacity: 0.95;
+}
+
+/* Disabled Card State */
+.m3-card.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+footer {
+  font-size: 0.75rem;
+  color: var(--md-sys-color-secondary);
+  margin-top: auto;
+}
